@@ -50,3 +50,22 @@ build/
 .packages
 .pub-cache/
 *.log
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private credentials
+credentials.json
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+
+# Private keys
+*.pem
+*.key
+*.p12
+
+# Android signing credentials
+*.jks
+*.keystore
+key.properties
